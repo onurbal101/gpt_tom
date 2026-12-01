@@ -4,7 +4,7 @@
 
 This is the code repository for the article with the title stated above, written by Burcu Ünlütabak and Onur Bal.
 
-The authors can be contacted either at [burcuunlutabak@gmail.com](mailto:burcuunlutabak@gmail.com) or [onurbal101@gmail.com](mailto:onurbal101@gmail.com).
+For questions about the article, contact [Burcu Ünlütabak](mailto:burcuunlutabak@gmail.com).
 
 ## Usage Guide
 
